@@ -32,6 +32,14 @@ nebulix/
 ├── herramientas/
 │   └── stack-tecnologico.md           — Herramientas y tecnologías que usamos
 │
+├── estandares/
+│   ├── README.md                      — Principios generales y qué archivo aplica a qué
+│   ├── mantenibilidad.md              — Límites de tamaño, separación lógica/UI, magic numbers, errores
+│   ├── convenciones-nomenclatura.md   — Nombres de archivos, variables, funciones, commits, BD, rutas API
+│   ├── estructura-web.md              — Carpetas para proyectos web (React, Next.js, Astro)
+│   ├── estructura-flutter.md          — Carpetas para apps Flutter (Clean Architecture)
+│   └── estructura-backend.md          — Carpetas para APIs REST (Node.js / Python)
+│
 ├── metodologia/
 │   ├── proceso-de-proyecto.md         — Las 5 fases del ciclo de vida de un proyecto
 │   ├── calidad-y-seguridad.md         — Estándares de código, seguridad y auditoría
@@ -88,6 +96,8 @@ nebulix/
 | [plantillas/propuesta-cliente.md](plantillas/propuesta-cliente.md) | Datos de contacto de Nebulix, web corporativa (si la hay) |
 | [empresa/quienes-somos.md](empresa/quienes-somos.md) | Nombre del segundo integrante, datos de contacto completos |
 | [negocio/proceso-comercial.md](negocio/proceso-comercial.md) | Objeciones frecuentes y respuestas (se irán descubriendo con los primeros clientes) |
+| [estandares/mantenibilidad.md](estandares/mantenibilidad.md) | Ajustar los límites de líneas si el equipo decide valores distintos |
+| [estandares/estructura-web.md](estandares/estructura-web.md) | Confirmar el framework web principal (React, Next.js, Astro...) |
 
 ### Crecimiento continuo — completar con la experiencia
 

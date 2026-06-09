@@ -72,6 +72,18 @@ Ante la duda sobre dónde colocar algo, elige la carpeta cuyo nombre más se ace
 ### Si la pregunta es sobre herramientas, tecnologías o el stack
 → Leer primero: `herramientas/stack-tecnologico.md`
 
+### Si la pregunta es sobre cómo estructurar carpetas o archivos de código
+→ Leer primero: `estandares/README.md`
+→ Web (React/Next.js/Astro): `estandares/estructura-web.md`
+→ App móvil (Flutter): `estandares/estructura-flutter.md`
+→ API / backend (Node.js/Python): `estandares/estructura-backend.md`
+
+### Si la pregunta es sobre nombres de archivos, variables, funciones, commits o rutas de API
+→ Leer primero: `estandares/convenciones-nomenclatura.md`
+
+### Si la pregunta es sobre límites de tamaño de archivos, separación lógica/UI, magic numbers, errores o cualquier regla de calidad de código
+→ Leer primero: `estandares/mantenibilidad.md`
+
 ### Si no sabes dónde buscar
 → Leer `README.md` para orientarse y luego el archivo más relevante
 
@@ -99,6 +111,14 @@ nebulix/
 │
 ├── herramientas/
 │   └── stack-tecnologico.md           — Todas las herramientas con criterios de elección
+│
+├── estandares/
+│   ├── README.md                      — Principios generales y qué archivo aplica a qué
+│   ├── mantenibilidad.md              — Límites de tamaño, separación lógica/UI, errores, magic numbers
+│   ├── convenciones-nomenclatura.md   — Nombres de archivos, variables, funciones, commits, BD, rutas API
+│   ├── estructura-web.md              — Estructura de carpetas para proyectos web (React, Next.js, Astro)
+│   ├── estructura-flutter.md          — Estructura de carpetas para apps Flutter (Clean Architecture)
+│   └── estructura-backend.md          — Estructura de carpetas para APIs (Node.js / Python)
 │
 ├── metodologia/
 │   ├── proceso-de-proyecto.md         — 5 fases: definición, diseño, desarrollo, testing, entrega
