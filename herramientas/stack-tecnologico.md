@@ -1,5 +1,18 @@
 # Stack Tecnológico y Herramientas
 
+## Stack web
+
+| Tecnología | Uso | Cuándo |
+|---|---|---|
+| **Astro** | Generador de sitios estáticos | Webs corporativas, landings, webs con pocas páginas. Output HTML estático, sin JS en cliente salvo interacciones explícitas. |
+| **Next.js** | Framework React con SSR/SSG | Webs con autenticación, paneles de admin, contenido dinámico o rutas protegidas |
+| **React** | Librería de componentes | Dentro de proyectos Next.js o cuando se necesita estado complejo en cliente |
+
+**Por qué Astro para landings:**
+Astro genera HTML 100% estático en build time. El navegador recibe HTML completo — sin esperar JS para ver contenido. Cada sección es un componente `.astro` con sus estilos scoped. Despliega en cualquier hosting estático (Netlify, Vercel, IONOS). Es la elección por defecto para cualquier web informativa o landing page.
+
+---
+
 ## Herramientas de diseño y contenido visual
 
 | Herramienta | Uso | Observaciones |

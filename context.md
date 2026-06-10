@@ -93,8 +93,9 @@ Ante la duda sobre dónde colocar algo, elige la carpeta cuyo nombre más se ace
 
 ```
 nebulix/
-├── README.md                          — Índice general y pendientes de personalizar
+├── README.md                          — Índice general del repositorio
 ├── context.md                         — Este archivo
+├── pendiente.md                       — Tareas y decisiones pendientes por el equipo
 │
 ├── empresa/
 │   ├── quienes-somos.md               — Perfil del equipo, filosofía y diferenciadores

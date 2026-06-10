@@ -114,31 +114,53 @@ proyecto-cliente/
 
 ---
 
-## Estructura para landing pages simples
+## Estructura para landing pages estáticas (HTML + CSS + JS vanilla)
 
-Para proyectos sin gestión de estado ni lógica compleja (landing page, web corporativa):
+Para landing pages sin framework, sin bundler y sin gestión de estado. Ideal cuando la prioridad es velocidad de despliegue, sin dependencias de build y con el cliente en un hosting estático sencillo.
 
 ```
 proyecto-cliente/
-├── public/
-│   └── assets/
-│       ├── images/
-│       └── icons/
-├── src/
-│   ├── components/        # Secciones de la página
-│   │   ├── Header/
-│   │   ├── Hero/
-│   │   ├── Services/
-│   │   ├── Contact/
-│   │   └── Footer/
-│   ├── styles/
-│   │   ├── globals.css
-│   │   └── variables.css
-│   └── utils/
-│       └── validators.js  # Validación del formulario de contacto
+├── context.md             — Reglas del proyecto adaptadas al stack
+├── pendiente.md           — Datos reales pendientes del cliente
+├── estilo.md              — Guía visual: paleta, tipografía, secciones, prompts IA
+├── landing_context/       — Documentación de diseño (no se toca durante el desarrollo)
+│   ├── 01-marca-y-contenido.md
+│   ├── 02-paginas-y-secciones.md
+│   ├── 03-logica-tecnica.md
+│   ├── 04-diseno-visual.md
+│   ├── 05-integraciones.md
+│   └── 06-mejoras-pendientes.md
 ├── index.html
-└── .env.example
+├── gracias.html           — Solo si hay pasarela de pago / compra
+├── cancelado.html         — Solo si hay pasarela de pago / compra
+└── assets/
+    ├── css/
+    │   ├── variables.css  — Solo variables CSS (:root). Ningún color fuera de aquí.
+    │   ├── base.css       — Reset, body, tipografía global, clases utilitarias
+    │   ├── nav.css        — Navegación fija + menú móvil overlay
+    │   ├── hero.css       — Hero section + animaciones de entrada
+    │   ├── [seccion].css  — Un archivo por sección del diseño (máx. 150 líneas c/u)
+    │   ├── footer.css     — Footer
+    │   ├── modal.css      — Modales (contacto u otros)
+    │   ├── status.css     — Páginas de estado (gracias, cancelado) si existen
+    │   └── responsive.css — Todos los media queries agrupados (máx. 200 líneas)
+    ├── js/
+    │   ├── constants.js   — Magic numbers y selectores reutilizables
+    │   ├── nav.js         — Lógica de nav scroll + menú móvil
+    │   ├── [modulo].js    — Un archivo por responsabilidad funcional
+    │   └── main.js        — Solo importa e inicializa los módulos. Sin lógica propia.
+    └── img/
+        └── [assets del proyecto]
 ```
+
+### Reglas específicas de este stack
+
+- **Sin estilos `style=""` inline** en el HTML. Todo va al CSS correspondiente con clase descriptiva.
+- **Sin IDs para estilos**: los IDs son exclusivos para selectores JS.
+- **CSS por sección**: cada sección del diseño tiene su propio archivo `.css`. Un archivo `.css` monolítico está prohibido.
+- **JS por responsabilidad**: cada comportamiento (nav, modal, formulario, animaciones) tiene su propio módulo. `main.js` solo orquesta.
+- **Todos los valores mágicos** (umbrales de scroll, delays, breakpoints) van en `constants.js`.
+- Los datos inventados o pendientes del cliente se marcan con `// [INVENTADO]` (JS) o `<!-- [INVENTADO] -->` (HTML) y se registran en `pendiente.md`.
 
 ---
 

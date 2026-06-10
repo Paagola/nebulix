@@ -17,14 +17,22 @@ Antes de escribir una sola línea de código, cada proyecto pasa por una fase de
 - Definición del público objetivo y mensajes clave
 
 ### Entregables de esta fase
-Estructura de archivos `.md` que documenta:
-- `objetivo.md` — qué debe lograr el proyecto y métricas de éxito
-- `publico-objetivo.md` — perfil del usuario final
-- `funcionalidades.md` — listado completo de funcionalidades requeridas
-- `contenido.md` — textos, imágenes, vídeos y recursos necesarios
-- `integraciones.md` — servicios externos a conectar
-- `seguridad.md` — requisitos de seguridad y datos sensibles a proteger
-- `legislacion.md` — normativas aplicables (RGPD, cookies, comercio electrónico...)
+
+**Documentación de proyecto** (carpeta `landing_context/` para webs, o carpeta `docs/` para apps):
+- `01-marca-y-contenido.md` — identidad de marca, copy exacto de cada sección, activos gráficos
+- `02-paginas-y-secciones.md` — estructura de páginas, orden de secciones, anclajes de nav
+- `03-logica-tecnica.md` — comportamiento JS, integraciones, breakpoints, SEO
+- `04-diseno-visual.md` — sistema de diseño: paleta, tipografía, componentes, animaciones
+- `05-integraciones.md` — servicios externos, iframes, APIs, URLs de redirección
+- `06-mejoras-pendientes.md` — pendientes técnicos y decisiones de diseño abiertas
+
+**Archivos raíz del proyecto:**
+- `context.md` — reglas de calidad, estructura de archivos y checklist adaptados al stack concreto del proyecto. Deriva de los estándares de empresa pero los aplica al lenguaje y arquitectura reales.
+- `pendiente.md` — todos los datos reales que el cliente aún no ha entregado (URLs, iframes, imágenes definitivas). Permite que la IA use placeholders marcados con `[INVENTADO]` y sustituirlos cuando lleguen.
+- `estilo.md` — guía visual completa: principios inamovibles, paleta, tipografía, descripción visual sección a sección, prompts de generación de imágenes con IA y prompt de vídeo para el banner.
+
+> **Nunca se empieza a escribir código sin estos archivos completos.**
+> La IA necesita toda esta información para generar código correcto de una sola pasada.
 
 ---
 
@@ -33,10 +41,18 @@ Estructura de archivos `.md` que documenta:
 **Objetivo**: definir cómo se va a construir antes de construirlo.
 
 ### Actividades
-- Esquema de contenidos con Relume.io (estructura de secciones y páginas)
+- Esquema de contenidos con **Relume.io**: generar sitemap y wireframes con un prompt detallado de la marca, las secciones y el tono visual. Seleccionar las secciones que encajan y complementar con referencias de otras webs.
 - Wireframes o bocetos de las pantallas principales
 - Definición de la arquitectura técnica (tecnologías, base de datos, APIs)
 - Checklist técnico priorizado: lista ordenada de todo lo que hay que implementar
+
+### Workflow con Relume.io (aprendido en proyecto ALTACOPA)
+
+1. Preparar un prompt que incluya: nombre y descripción del negocio, tono visual, lista de secciones requeridas con su contenido, paleta y tipografía. Ver plantilla en `plantillas/propuesta-cliente.md`.
+2. Generar el proyecto en Relume.io y revisar el sitemap propuesto.
+3. Seleccionar las secciones que mejor representen la marca — mezclar con referencias externas si ninguna variante encaja al 100%.
+4. Si el primer intento no convence, **eliminar y repetir** con el prompt ajustado. Es más rápido rehacer el prompt que editar un resultado malo.
+5. Una vez elegidas las secciones, documentar la estructura en `landing_context/02-paginas-y-secciones.md` antes de exportar a código.
 
 ---
 

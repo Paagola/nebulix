@@ -76,36 +76,9 @@ nebulix/
 
 ---
 
-## Pendiente de personalizar
+## Tareas pendientes
 
-> Estos archivos son plantillas funcionales pero contienen decisiones que el equipo debe tomar.
-> Busca los campos marcados con `[COMPLETAR]` o `🔧` en cada archivo.
-
-### Prioridad alta — antes de hablar con el primer cliente
-
-| Archivo | Qué falta por decidir |
-|---|---|
-| [negocio/precios.md](negocio/precios.md) | Rangos de precio por tier, estructura de pagos (%), forma de pago aceptada, días de garantía |
-| [negocio/proceso-comercial.md](negocio/proceso-comercial.md) | Canales de captación activos, plazo de entrega de propuestas, cadencia de actualizaciones al cliente |
-| [legal/contrato-tipo.md](legal/contrato-tipo.md) | Datos legales del equipo (nombre, NIF, domicilio), plazos de pago, número de revisiones incluidas, ciudad de jurisdicción |
-
-### Prioridad media — antes del primer proyecto
-
-| Archivo | Qué falta por decidir |
-|---|---|
-| [plantillas/propuesta-cliente.md](plantillas/propuesta-cliente.md) | Datos de contacto de Nebulix, web corporativa (si la hay) |
-| [empresa/quienes-somos.md](empresa/quienes-somos.md) | Nombre del segundo integrante, datos de contacto completos |
-| [negocio/proceso-comercial.md](negocio/proceso-comercial.md) | Objeciones frecuentes y respuestas (se irán descubriendo con los primeros clientes) |
-| [estandares/mantenibilidad.md](estandares/mantenibilidad.md) | Ajustar los límites de líneas si el equipo decide valores distintos |
-| [estandares/estructura-web.md](estandares/estructura-web.md) | Confirmar el framework web principal (React, Next.js, Astro...) |
-
-### Crecimiento continuo — completar con la experiencia
-
-| Archivo | Cuándo completarlo |
-|---|---|
-| [negocio/proceso-comercial.md](negocio/proceso-comercial.md) — métricas | Cuando tengáis datos reales de conversión |
-| [negocio/precios.md](negocio/precios.md) — tarifa de mantenimiento | Cuando tengáis el primer cliente post-entrega |
-| [negocio/proceso-comercial.md](negocio/proceso-comercial.md) — objeciones | Después de cada reunión de ventas fallida |
+Ver [`pendiente.md`](pendiente.md) para el listado completo de decisiones y archivos que faltan por completar antes de operar.
 
 ---
 
