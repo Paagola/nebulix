@@ -11,6 +11,14 @@
 **Por qué Astro para landings:**
 Astro genera HTML 100% estático en build time. El navegador recibe HTML completo — sin esperar JS para ver contenido. Cada sección es un componente `.astro` con sus estilos scoped. Despliega en cualquier hosting estático (Netlify, Vercel, IONOS). Es la elección por defecto para cualquier web informativa o landing page.
 
+**Astro + React (para landings con interactividad avanzada):**
+Cuando una landing necesita componentes con estado compartido en cliente (grids interactivos, animaciones físicas), se añade React como isla dentro del proyecto Astro. El resto de la página sigue siendo HTML estático. Ver `estandares/integracion-react-en-astro.md` para la guía completa de instalación.
+
+Versiones compatibles confirmadas (proyecto ALTACOPA, 2026):
+- `astro@4` + `@astrojs/react@3` + `react@18` ← esta combinación funciona
+- `@astrojs/react@5` requiere Astro 5 — no mezclar
+- `tailwindcss@3` + `@astrojs/tailwind` ← Tailwind v4 rompe el PostCSS plugin
+
 ---
 
 ## Herramientas de diseño y contenido visual
@@ -38,8 +46,10 @@ Astro genera HTML 100% estático en build time. El navegador recibe HTML complet
 - **WhatsApp Business API** — notificaciones y atención automatizada
 - **Stripe / PayPal** — pasarela de pagos en e-commerce
 - **Google Maps API** — localización de negocios y rutas
-- **SMTP / Resend** — envío de emails transaccionales
+- **SMTP / Resend** — envío de emails transaccionales (Resend es gratuito hasta 3.000/mes)
 - **reCAPTCHA** — protección de formularios contra bots
+- **Formspree** — formularios de contacto sin backend propio, gratuito hasta 50 envíos/mes
+- **Vercel** — hosting estático gratuito para proyectos Astro/Next.js; detecta el framework automáticamente
 
 ## Flujo de trabajo con IA
 

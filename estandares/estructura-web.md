@@ -164,6 +164,48 @@ proyecto-cliente/
 
 ---
 
+## Estructura para landing pages Astro + React
+
+Para landings que necesitan componentes con estado interactivo en cliente (grids con hover, animaciones físicas) sin abandonar el HTML estático de Astro.
+
+```
+proyecto-cliente/src/
+├── public/
+│   └── img/                   — Imágenes estáticas (PNG, JPG, WebP)
+├── src/
+│   ├── components/
+│   │   ├── ui/                — Componentes React genéricos sin lógica de negocio
+│   │   │   ├── focus-cards.tsx
+│   │   │   └── ...
+│   │   ├── Nav.astro          — Componentes Astro normales
+│   │   ├── Hero.astro
+│   │   └── [Seccion].astro
+│   ├── data/
+│   │   └── *.json             — Datos dinámicos (eventos, stats, cards)
+│   ├── layouts/
+│   │   └── Layout.astro       — Layout base: importa CSS global + Tailwind
+│   ├── lib/
+│   │   └── utils.ts           — cn() utility (clsx + tailwind-merge)
+│   ├── pages/
+│   │   └── index.astro        — Compone las secciones; contiene el JS de scroll
+│   └── styles/
+│       ├── variables.css      — Variables CSS: paleta, tipografía, sombras
+│       ├── base.css           — Reset, body, animate-on-scroll, utilities
+│       └── tailwind.css       — Solo @tailwind components + utilities (sin @base)
+├── astro.config.mjs           — integrations: [react(), tailwind({ applyBaseStyles: false })]
+├── tailwind.config.mjs        — content: ['./src/**/*.{astro,html,js,jsx,ts,tsx}']
+└── tsconfig.json              — paths: { "@/*": ["./src/*"] }
+```
+
+**Reglas específicas:**
+- Componentes React en `components/ui/` — solo se usan si requieren estado en cliente
+- Usar `client:only="react"` para componentes con hooks del DOM (no `client:load`)
+- CSS del proyecto en `variables.css` / `base.css` — los componentes React acceden a las variables via `style={{ color: "var(--gold)" }}`
+- Tailwind solo para las clases de los componentes React — el CSS global del proyecto sigue en archivos `.css`
+- Ver `estandares/integracion-react-en-astro.md` para instalación y gotchas de versiones
+
+---
+
 ## Estructura del panel de administración
 
 El panel de admin siempre está separado de la web pública, incluso si comparten repositorio:

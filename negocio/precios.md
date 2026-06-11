@@ -19,11 +19,19 @@
 ### Web corporativa / landing page
 > Presencia digital profesional para un negocio: página de inicio, servicios, contacto, formularios.
 
-| Tier | Incluye | Precio orientativo 🔧 |
+| Tier | Incluye | Precio orientativo |
 |---|---|---|
-| **Básico** | Hasta 4 secciones, formulario de contacto, diseño responsive, SSL | [X00] – [X00] € |
-| **Estándar** | Hasta 8 secciones, efectos visuales (parallax), chatbot básico, integración Google Maps | [X.000] – [X.000] € |
-| **Premium** | Web completa con múltiples páginas, automatizaciones (n8n), chatbot IA avanzado, imágenes generadas a medida | [X.000]+ € |
+| **Básico** | Hasta 4 secciones, formulario de contacto, diseño responsive, SSL | 600 – 900 € |
+| **Estándar** | Hasta 8 secciones, animaciones de scroll, parallax, imágenes IA, componentes interactivos | 1.000 – 1.800 € |
+| **Premium** | Web completa con múltiples páginas, componentes React avanzados, automatizaciones (n8n), chatbot IA | 2.000 – 3.500 € |
+
+**Referencia real — Proyecto ALTACOPA (2026):**
+Landing de ~9 secciones con vídeo hero, animaciones de scroll profesionales, parallax en múltiples secciones, grids interactivos (React/FocusCards), imágenes generadas con IA, sistema de diseño completo. Precio de mercado justo: **1.200 – 1.800 €** de entrada.
+
+**Mensualidad de mantenimiento referencia:**
+- Solo hosting Vercel (coste real: 0 €) → cobrar 25 – 40 €/mes
+- Hosting + 1-2 actualizaciones de contenido/mes → 50 – 80 €/mes
+- Hosting + cambios ilimitados + SEO básico → 100 – 150 €/mes
 
 ### E-commerce + panel de gestión
 > Tienda online con catálogo, carrito, pasarela de pago y panel de administración.
