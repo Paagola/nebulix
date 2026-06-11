@@ -35,6 +35,9 @@ Ante la duda sobre dónde colocar algo, elige la carpeta cuyo nombre más se ace
 ### Si la pregunta es sobre la empresa, el equipo o el posicionamiento
 → Leer primero: `empresa/quienes-somos.md`, `empresa/propuesta-de-valor.md`
 
+### Si la pregunta es sobre proyectos realizados o portfolio
+→ Leer primero: `empresa/portfolio.md`
+
 ### Si la pregunta es sobre un servicio concreto que ofrecemos
 → Leer primero: el archivo de `servicios/` correspondiente
 - Webs → `servicios/desarrollo-web.md`
@@ -99,7 +102,8 @@ nebulix/
 │
 ├── empresa/
 │   ├── quienes-somos.md               — Perfil del equipo, filosofía y diferenciadores
-│   └── propuesta-de-valor.md          — Problema que resolvemos, clientes objetivo
+│   ├── propuesta-de-valor.md          — Problema que resolvemos, clientes objetivo
+│   └── portfolio.md                   — Proyectos reales entregados (Altacopa, Glitch Night)
 │
 ├── servicios/
 │   ├── desarrollo-web.md              — Webs, automatizaciones, parallax, chatbots

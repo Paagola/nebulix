@@ -21,51 +21,22 @@
 
 | Tier | Incluye | Precio orientativo |
 |---|---|---|
-| **Básico** | Hasta 4 secciones, formulario de contacto, diseño responsive, SSL | 600 – 900 € |
-| **Estándar** | Hasta 8 secciones, animaciones de scroll, parallax, imágenes IA, componentes interactivos | 1.000 – 1.800 € |
-| **Premium** | Web completa con múltiples páginas, componentes React avanzados, automatizaciones (n8n), chatbot IA | 2.000 – 3.500 € |
+| **Básico** | Hasta 4 secciones, formulario de contacto, diseño responsive, SSL | 350 – 600 € |
+| **Estándar** | Hasta 8 secciones, animaciones de scroll, parallax, imágenes IA, componentes interactivos | 700 – 1.400 € |
+| **Premium** | Web completa con múltiples páginas, componentes React avanzados, automatizaciones (n8n), chatbot IA | 1.500 – 2.500 € |
 
 **Referencia real — Proyecto ALTACOPA (2026):**
-Landing de ~9 secciones con vídeo hero, animaciones de scroll profesionales, parallax en múltiples secciones, grids interactivos (React/FocusCards), imágenes generadas con IA, sistema de diseño completo. Precio de mercado justo: **1.200 – 1.800 €** de entrada.
+Landing de ~9 secciones con vídeo hero, animaciones de scroll profesionales, parallax en múltiples secciones, grids interactivos (React/FocusCards), imágenes generadas con IA, sistema de diseño completo → tier Estándar/Premium.
 
 **Mensualidad de mantenimiento referencia:**
 - Solo hosting Vercel (coste real: 0 €) → cobrar 25 – 40 €/mes
 - Hosting + 1-2 actualizaciones de contenido/mes → 50 – 80 €/mes
 - Hosting + cambios ilimitados + SEO básico → 100 – 150 €/mes
 
-### E-commerce + panel de gestión
-> Tienda online con catálogo, carrito, pasarela de pago y panel de administración.
+### E-commerce, apps móviles, sistemas de reservas y automatizaciones
+> Proyectos con mayor complejidad técnica. El precio depende directamente del alcance funcional definido en la reunión de análisis.
 
-| Tier | Incluye | Precio orientativo 🔧 |
-|---|---|---|
-| **Básico** | Catálogo de productos, carrito, pago con Stripe/PayPal, panel de gestión sencillo | [X.000] – [X.000] € |
-| **Estándar** | Todo lo anterior + control de stock, gestión de pedidos, notificaciones automáticas | [X.000] – [X.000] € |
-| **Avanzado** | Todo lo anterior + app móvil de gestión, integraciones con proveedor, informes | [X.000]+ € |
-
-### Sistema de reservas / citas
-> Reservas online integradas con el calendario del negocio.
-
-| Tier | Incluye | Precio orientativo 🔧 |
-|---|---|---|
-| **Básico** | Formulario de reserva + confirmación por email + Google Calendar | [X00] – [X.000] € |
-| **Completo** | Todo lo anterior + gestión de disponibilidad, recordatorios automáticos (SMS/WhatsApp), panel de administración | [X.000] – [X.000] € |
-
-### Aplicación móvil (Flutter)
-> App nativa para Android e iOS.
-
-| Tier | Incluye | Precio orientativo 🔧 |
-|---|---|---|
-| **MVP** | Pantallas principales, autenticación, conexión con API existente | [X.000] – [X.000] € |
-| **Completa** | App funcional completa con backend propio, notificaciones push, publicación en tiendas | [X.000]+ € |
-
-### Automatizaciones puntuales (n8n)
-> Flujos de trabajo específicos sin desarrollo web asociado.
-
-| Tipo | Precio orientativo 🔧 |
-|---|---|
-| Flujo simple (1-2 pasos, ej: formulario → email) | [X00] – [X00] € |
-| Flujo complejo (multi-paso, condicionales, integración con APIs) | [X00] – [X.000] € |
-| Chatbot IA integrado en web existente | [X00] – [X.000] € |
+Precio a consultar — se elabora presupuesto detallado tras análisis inicial gratuito.
 
 ---
 

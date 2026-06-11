@@ -18,7 +18,8 @@ Nebulix es una consultoría digital especializada en pequeños negocios y locale
 nebulix/
 ├── empresa/
 │   ├── quienes-somos.md               — Perfil del equipo y diferenciadores
-│   └── propuesta-de-valor.md          — Problema que resolvemos, para quién y por qué
+│   ├── propuesta-de-valor.md          — Problema que resolvemos, para quién y por qué
+│   └── portfolio.md                   — Proyectos reales entregados (Altacopa, Glitch Night)
 │
 ├── servicios/
 │   ├── desarrollo-web.md              — Webs profesionales con automatizaciones
