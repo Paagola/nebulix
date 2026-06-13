@@ -104,6 +104,7 @@ Antes de implementar un componente de terceros, leer su código fuente para ente
 **Fuentes de componentes de calidad:**
 | Fuente | Tipo | Notas |
 |---|---|---|
+| [21st.dev](https://21st.dev/community/components) | React + Tailwind (estilo shadcn) | Primera opción: catálogo amplio, instalación por CLI — ver `herramientas/componentes-21st-dev.md` |
 | [ui.aceternity.com](https://ui.aceternity.com) | React + Tailwind | FocusCards, carruseles estilo Apple, efectos de hover |
 | [componentry.fun](https://www.componentry.fun) | React + Framer Motion | Scroll-based velocity, tipografía de partículas, geometric hero |
 | [land-book.com](https://land-book.com) | Referencias visuales | Plantillas reales para extraer referencias de estética |

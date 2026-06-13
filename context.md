@@ -74,6 +74,9 @@ Ante la duda sobre dónde colocar algo, elige la carpeta cuyo nombre más se ace
 
 ### Si la pregunta es sobre herramientas, tecnologías o el stack
 → Leer primero: `herramientas/stack-tecnologico.md`
+- Animaciones en React → `herramientas/framer-motion.md`
+- Diseño UI/UX asistido por IA (skill de Claude Code) → `herramientas/skill-ui-ux-pro-max.md`
+- Componentes React de terceros → `herramientas/componentes-21st-dev.md`
 
 ### Si la pregunta es sobre cómo estructurar carpetas o archivos de código
 → Leer primero: `estandares/README.md`
@@ -86,6 +89,9 @@ Ante la duda sobre dónde colocar algo, elige la carpeta cuyo nombre más se ace
 
 ### Si la pregunta es sobre límites de tamaño de archivos, separación lógica/UI, magic numbers, errores o cualquier regla de calidad de código
 → Leer primero: `estandares/mantenibilidad.md`
+
+### Si hay que editar la web corporativa de Nebulix
+→ Leer primero: `nebulix-consulting/context.md` (identidad, arquitectura y reglas propias de la web)
 
 ### Si no sabes dónde buscar
 → Leer `README.md` para orientarse y luego el archivo más relevante
@@ -115,7 +121,10 @@ nebulix/
 │   └── proceso-comercial.md           — Embudo comercial completo de lead a kickoff
 │
 ├── herramientas/
-│   └── stack-tecnologico.md           — Todas las herramientas con criterios de elección
+│   ├── stack-tecnologico.md           — Todas las herramientas con criterios de elección
+│   ├── framer-motion.md               — Animaciones React: instalación, rebrand a Motion, reglas de uso
+│   ├── skill-ui-ux-pro-max.md         — Skill de Claude Code para diseño UI/UX (instalado a nivel usuario)
+│   └── componentes-21st-dev.md        — Componentes React de 21st.dev: instalación por CLI y checklist
 │
 ├── estandares/
 │   ├── README.md                      — Principios generales y qué archivo aplica a qué
@@ -133,9 +142,9 @@ nebulix/
 ├── legal/
 │   └── contrato-tipo.md               — Plantilla de contrato con todas las cláusulas
 │
-└── plantillas/
-    ├── propuesta-cliente.md           — Propuesta comercial para exportar a PDF
-    └── estructura-proyecto/           — Documentación base para cada proyecto de cliente
+├── plantillas/
+│   ├── propuesta-cliente.md           — Propuesta comercial para exportar a PDF
+│   └── estructura-proyecto/           — Documentación base para cada proyecto de cliente
         ├── 00-indice.md               — Estado del proyecto y checklists
         ├── 01-objetivo.md             — Objetivo, métricas de éxito, fuera de alcance
         ├── 02-publico-objetivo.md     — Perfil del usuario final y administrador
@@ -144,8 +153,11 @@ nebulix/
         ├── 05-integraciones.md        — APIs externas, costes y dependencias críticas
         ├── 06-seguridad.md            — Datos sensibles, autenticación, cifrado
         ├── 07-legislacion.md          — Normativas aplicables al proyecto concreto
-        ├── 08-arquitectura-tecnica.md — Stack, modelo de datos, variables de entorno
-        └── 09-checklist-desarrollo.md — Tareas priorizadas y checklist de entrega
+│       ├── 08-arquitectura-tecnica.md — Stack, modelo de datos, variables de entorno
+│       └── 09-checklist-desarrollo.md — Tareas priorizadas y checklist de entrega
+│
+└── nebulix-consulting/                — Web corporativa de Nebulix (React 19 + Vite + Tailwind 4 + Motion 12)
+    └── context.md                     — Reglas, identidad y arquitectura de la web — leer antes de editarla
 ```
 
 ---

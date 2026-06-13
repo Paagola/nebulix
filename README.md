@@ -31,7 +31,10 @@ nebulix/
 │   └── proceso-comercial.md           — De lead a cliente firmado, paso a paso
 │
 ├── herramientas/
-│   └── stack-tecnologico.md           — Herramientas y tecnologías que usamos
+│   ├── stack-tecnologico.md           — Herramientas y tecnologías que usamos
+│   ├── framer-motion.md               — Librería de animaciones React (instalación y reglas de uso)
+│   ├── skill-ui-ux-pro-max.md         — Skill de Claude Code con inteligencia de diseño UI/UX
+│   └── componentes-21st-dev.md        — Catálogo de componentes React de la comunidad (21st.dev)
 │
 ├── estandares/
 │   ├── README.md                      — Principios generales y qué archivo aplica a qué
@@ -49,9 +52,9 @@ nebulix/
 ├── legal/
 │   └── contrato-tipo.md               — Plantilla de contrato de servicios
 │
-└── plantillas/
-    ├── propuesta-cliente.md           — Plantilla de propuesta comercial para clientes
-    └── estructura-proyecto/           — Plantilla de documentación por proyecto
+├── plantillas/
+│   ├── propuesta-cliente.md           — Plantilla de propuesta comercial para clientes
+│   └── estructura-proyecto/           — Plantilla de documentación por proyecto
         ├── 00-indice.md               — Índice y checklists del proyecto
         ├── 01-objetivo.md             — Objetivo, métricas de éxito y alcance
         ├── 02-publico-objetivo.md     — Perfil del usuario final y del administrador
@@ -60,8 +63,10 @@ nebulix/
         ├── 05-integraciones.md        — Servicios externos, APIs y costes
         ├── 06-seguridad.md            — Requisitos de seguridad y datos sensibles
         ├── 07-legislacion.md          — Normativas aplicables al proyecto concreto
-        ├── 08-arquitectura-tecnica.md — Stack, estructura y decisiones técnicas
-        └── 09-checklist-desarrollo.md — Lista de tareas priorizada + checklist de entrega
+│       ├── 08-arquitectura-tecnica.md — Stack, estructura y decisiones técnicas
+│       └── 09-checklist-desarrollo.md — Lista de tareas priorizada + checklist de entrega
+│
+└── nebulix-consulting/                — Web corporativa de Nebulix (ver su context.md antes de editar)
 ```
 
 ---

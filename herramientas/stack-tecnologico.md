@@ -7,6 +7,8 @@
 | **Astro** | Generador de sitios estáticos | Webs corporativas, landings, webs con pocas páginas. Output HTML estático, sin JS en cliente salvo interacciones explícitas. |
 | **Next.js** | Framework React con SSR/SSG | Webs con autenticación, paneles de admin, contenido dinámico o rutas protegidas |
 | **React** | Librería de componentes | Dentro de proyectos Next.js o cuando se necesita estado complejo en cliente |
+| **Framer Motion / Motion** | Animaciones declarativas en React | Islas React animadas en Astro, microinteracciones, scroll effects. Ver [`framer-motion.md`](framer-motion.md) |
+| **21st.dev** | Catálogo de componentes React + Tailwind | Heros, formularios, textos animados listos para instalar por CLI. Ver [`componentes-21st-dev.md`](componentes-21st-dev.md) |
 
 **Por qué Astro para landings:**
 Astro genera HTML 100% estático en build time. El navegador recibe HTML completo — sin esperar JS para ver contenido. Cada sección es un componente `.astro` con sus estilos scoped. Despliega en cualquier hosting estático (Netlify, Vercel, IONOS). Es la elección por defecto para cualquier web informativa o landing page.
@@ -36,6 +38,7 @@ Versiones compatibles confirmadas (proyecto ALTACOPA, 2026):
 | Herramienta | Uso |
 |---|---|
 | **Claude Code** | Asistente de programación principal; revisión de código, generación, refactoring y auditoría |
+| **Skill UI/UX Pro Max** | Inteligencia de diseño para Claude Code: estilos, paletas, tipografía y directrices UX. Instalado a nivel usuario. Ver [`skill-ui-ux-pro-max.md`](skill-ui-ux-pro-max.md) |
 | **n8n** | Motor de automatizaciones: conecta servicios, dispara flujos y procesa datos sin código |
 | **Flutter** | Desarrollo de aplicaciones móviles multiplataforma (Android + iOS) |
 | **Git** | Control de versiones en todos los proyectos |

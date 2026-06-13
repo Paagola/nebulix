@@ -16,6 +16,12 @@
 - [ ] **`plantillas/estructura-proyecto/07-legislacion.md`** — Plantilla para documentar las normativas aplicables a cada proyecto concreto (referenciada en el índice pero no creada)
 - [ ] **`plantillas/estructura-proyecto/08-arquitectura-tecnica.md`** — Plantilla para documentar el stack, modelo de datos y variables de entorno de cada proyecto (referenciada en el índice pero no creada)
 
+## Prioridad media — web corporativa (nebulix-consulting)
+
+- [ ] **`nebulix-consulting/`** — Generar `about_duo_developers.png` con el prompt entregado en el rediseño (junio 2026) y sustituir `altacopa_preview.png` por captura real de la web de Altacopa
+- [ ] **`nebulix-consulting/constants/projects.ts`** — Añadir la URL real de Altacopa cuando esté desplegada
+- [ ] **`nebulix-consulting/`** — Optimizar `banner.png` (2.8 MB) a WebP antes del lanzamiento
+
 ## Prioridad media — antes del primer proyecto
 
 - [ ] **[plantillas/propuesta-cliente.md](plantillas/propuesta-cliente.md)** — Añadir datos de contacto reales de Nebulix y web corporativa (si la hay)
