@@ -77,6 +77,7 @@ Ante la duda sobre dónde colocar algo, elige la carpeta cuyo nombre más se ace
 - Animaciones en React → `herramientas/framer-motion.md`
 - Diseño UI/UX asistido por IA (skill de Claude Code) → `herramientas/skill-ui-ux-pro-max.md`
 - Componentes React de terceros → `herramientas/componentes-21st-dev.md`
+- Integración Shopify con Claude Code → `herramientas/shopify-mcp.md`
 
 ### Si la pregunta es sobre cómo estructurar carpetas o archivos de código
 → Leer primero: `estandares/README.md`
@@ -124,7 +125,8 @@ nebulix/
 │   ├── stack-tecnologico.md           — Todas las herramientas con criterios de elección
 │   ├── framer-motion.md               — Animaciones React: instalación, rebrand a Motion, reglas de uso
 │   ├── skill-ui-ux-pro-max.md         — Skill de Claude Code para diseño UI/UX (instalado a nivel usuario)
-│   └── componentes-21st-dev.md        — Componentes React de 21st.dev: instalación por CLI y checklist
+│   ├── componentes-21st-dev.md        — Componentes React de 21st.dev: instalación por CLI y checklist
+│   └── shopify-mcp.md                 — Integración Shopify + MCP: instalación, scopes, casos de uso y seguridad
 │
 ├── estandares/
 │   ├── README.md                      — Principios generales y qué archivo aplica a qué

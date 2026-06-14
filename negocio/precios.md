@@ -81,6 +81,8 @@ Los siguientes elementos se presupuestan aparte si el cliente los requiere:
 - Mantenimiento mensual (ver tarifa de mantenimiento)
 - Renovación de dominio y hosting (coste gestionado por el cliente o repercutido a coste)
 
+**Referencia de coste de dominio Nebulix:** dominio propio adquirido por **11,25 €/año**.
+
 ---
 
 ## Tarifa de mantenimiento mensual 🔧
