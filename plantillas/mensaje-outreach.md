@@ -106,21 +106,37 @@ Todo mensaje de outreach de Nebulix sigue esta estructura. El orden importa.
 
 ## PARTE 3 — Template WhatsApp
 
-> Versión corta. WhatsApp es un canal informal — párrafos cortos, lenguaje cercano pero profesional. Sin formato markdown. Sin asteriscos ni negritas (no se ven bien en todos los dispositivos).
+> Versión corta. WhatsApp soporta formato básico: *negrita* con asteriscos, _cursiva_ con guiones bajos. Usar separadores de línea (─────) para dividir bloques. Párrafos cortos. Lenguaje cercano pero profesional — o formal de usted si el contacto lo requiere. Sin listas largas, sin bloques de texto seguido.
 
 ---
 
-Hola [nombre], soy [tu nombre] de Nebulix, los que te mencionamos el otro día lo de la consultoría digital.
+Hola [nombre], soy [tu nombre] de Nebulix, los que [contexto del primer contacto: ej. "estuvimos esta mañana comentándole que vendemos servicios digitales"].
 
-Estuvimos mirando un poco [nombre del negocio] y te cuento lo que encontramos: [1-2 frases sobre el problema concreto detectado. Ej: "no encontramos ningún sitio donde un cliente pueda reservar una cita para la vacuna de la gripe sin llamar por teléfono"].
+[1-2 frases sobre el problema concreto detectado. Ej: "Estuvimos buscando [nombre del negocio] como lo haría un cliente nuevo y [lo que encontramos / lo que no encontramos]."]
 
-[Frase sobre la brecha competitiva. Ej: "Vimos que [nombre de competidor cercano] sí tiene reservas online, y muchos negocios del sector ya lo están implementando"].
+[Frase sobre la brecha competitiva. Ej: "[Competidor concreto] sí tiene [funcionalidad], y en [sector] esto empieza a ser lo que los clientes esperan encontrar."]
 
-Lo que tenemos pensado para vosotros es [solución principal en 2-3 frases con beneficios concretos, no técnicos. Ej: "una plataforma donde vuestros clientes reservan sus citas directamente, vosotros lo veis en el calendario automáticamente y el cliente recibe confirmación por WhatsApp sin que tengáis que hacer nada"].
+─────────────────────
 
-Además, hemos pensado en algo que va un paso más allá: [upsell en 1-2 frases. Ej: "un sistema que avisa automáticamente a los clientes cuando se les acaba su medicación recurrente, para que vuelvan a vosotros antes de que se les olvide ir a la competencia"].
+*Tenemos dos opciones según lo que prefiera:*
 
-¿Tienes 20 minutos esta semana para que te lo contemos en detalle? ¿Te va mejor el martes o el miércoles?
+▸ *Opción 1 — [Nombre de la opción principal]* _(la que más recomendamos)_
+
+[Descripción en 2-3 frases con beneficios concretos. Sin tecnicismos. Qué puede hacer el cliente que antes no podía. Terminar con qué necesitamos de ellos para arrancar.]
+
+▸ *Opción 2 — [Nombre de la opción más sencilla]*
+
+[Descripción en 2-3 frases. Incluir siempre un argumento de valor monetario cuantificado: mesas, clientes, horas, euros. Ej: "un local en [zona] que aparece en Google en temporada puede captar fácilmente X mesas por semana de turistas que buscaron antes de salir del hotel. A [ticket medio] €, son entre X€ y X€ de facturación adicional cada semana solo con estar visible."]
+
+─────────────────────
+
+*Servicio adicional — [Nombre del upsell]*
+
+[Explicar la idea desde cero en 2-3 frases, como si el cliente no supiera nada. Qué hace, cómo funciona para ellos, qué no tienen que hacer. Separar claramente que tiene su propia mensualidad. Mencionar el límite de uso y que si no se supera no pasa nada; si se supera, el sistema avisa y la mensualidad se ajusta sola ese mes.]
+
+─────────────────────
+
+¿Cuál de las dos opciones le encaja mejor? [Pregunta de acción concreta según la opción preferida. Ej: "Si se decide por la opción 1, ¿podría pasarnos [lo que necesitamos] para preparar una demo?"]
 
 ---
 
