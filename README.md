@@ -28,7 +28,8 @@ nebulix/
 │
 ├── negocio/
 │   ├── precios.md                     — Modelo de precios y estructura de cobro
-│   └── proceso-comercial.md           — De lead a cliente firmado, paso a paso
+│   ├── proceso-comercial.md           — De lead a cliente firmado, paso a paso
+│   └── leads-activos.md               — Prospectos en curso: ficha, propuesta y estado por negocio
 │
 ├── herramientas/
 │   ├── stack-tecnologico.md           — Herramientas y tecnologías que usamos
@@ -54,7 +55,8 @@ nebulix/
 │   └── contrato-tipo.md               — Plantilla de contrato de servicios
 │
 ├── plantillas/
-│   ├── propuesta-cliente.md           — Plantilla de propuesta comercial para clientes
+│   ├── mensaje-outreach.md            — Informe previo + templates WhatsApp/email para primer contacto
+│   ├── propuesta-cliente.md           — Plantilla de propuesta comercial para clientes (PDF)
 │   └── estructura-proyecto/           — Plantilla de documentación por proyecto
         ├── 00-indice.md               — Índice y checklists del proyecto
         ├── 01-objetivo.md             — Objetivo, métricas de éxito y alcance

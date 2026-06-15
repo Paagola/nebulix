@@ -50,8 +50,12 @@ Ante la duda sobre dónde colocar algo, elige la carpeta cuyo nombre más se ace
 ### Si la pregunta es sobre cómo conseguir o cerrar clientes
 → Leer primero: `negocio/proceso-comercial.md`
 
+### Si la pregunta es sobre leads actuales o prospectos en curso
+→ Leer primero: `negocio/leads-activos.md`
+
 ### Si hay que preparar una propuesta para un cliente
-→ Usar como base: `plantillas/propuesta-cliente.md`
+→ Primer contacto por WhatsApp/email: `plantillas/mensaje-outreach.md`
+→ Propuesta formal en PDF: `plantillas/propuesta-cliente.md`
 → Consultar precios en: `negocio/precios.md`
 
 ### Si hay que preparar o revisar un contrato
@@ -145,6 +149,7 @@ nebulix/
 │   └── contrato-tipo.md               — Plantilla de contrato con todas las cláusulas
 │
 ├── plantillas/
+│   ├── mensaje-outreach.md            — Informe previo + templates WhatsApp/email para primer contacto
 │   ├── propuesta-cliente.md           — Propuesta comercial para exportar a PDF
 │   └── estructura-proyecto/           — Documentación base para cada proyecto de cliente
         ├── 00-indice.md               — Estado del proyecto y checklists
