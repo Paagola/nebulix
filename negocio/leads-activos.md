@@ -9,12 +9,12 @@
 
 | Negocio | Contacto | Reunión | Estado | Propuesta principal |
 |---|---|---|---|---|
-| Flipar Beach House | +34 672 87 88 24 | Mañana 11:00 | Reunión confirmada | Web + carta digital + RRSS con IA |
-| Heladería 900 Italiana | +34 722 75 82 06 | Martes 23 - 11:00 | Reunión confirmada | Web + automatización llamadas |
-| La Original - Heladería | Jumaju116@gmail.com | Sin fijar | Primer contacto pendiente | Renovación web + dominio |
+| Flipar Beach House | [guardar fuera del repo] | Mañana 11:00 | Reunión confirmada | Web + carta digital + RRSS con IA |
+| Heladería 900 Italiana | [guardar fuera del repo] | Martes 23 - 11:00 | Reunión confirmada | Web + automatización llamadas |
+| La Original - Heladería | [guardar fuera del repo] | Sin fijar | Primer contacto pendiente | Renovación web + dominio |
 | Heladeria Artesana Delizia | Sin contacto | — | Sin contactar | Web corporativa básica |
-| TAO Lounge | +34 632 91 50 75 | Sin fijar | Primer contacto pendiente | Web + hosting + automatizaciones |
-| Los Brothers Fuengirola | 643 60 31 01 | Sin fijar | Esperando que pase el contacto a sus jefes | Web + automatización personalizada |
+| TAO Lounge | [guardar fuera del repo] | Sin fijar | Primer contacto pendiente | Web + hosting + automatizaciones |
+| Los Brothers Fuengirola | [guardar fuera del repo] | Sin fijar | Esperando que pase el contacto a sus jefes | Web + automatización personalizada |
 
 ---
 
@@ -26,8 +26,7 @@
 
 **Sector:** Restauración / Beach food house
 **Localidad:** Fuengirola (zona playa)
-**Contacto:** +34 672 87 88 24
-**Perfil:** Chica argentina — preguntar por el vídeo con dron
+**Contacto:** [guardar fuera del repo]
 **Estado:** Reunión confirmada — mañana a las 11:00
 
 **Ubicación:** [Ver en Google Maps](https://www.google.com/maps/place/FLIPAR+Beach+Food+House/@36.5307079,-4.6247316,3a,75y,268.64h,90t/data=!3m7!1e1!3m5!1souVJ8h3F6X6C5r54t-c7xg!2e0!6shttps:%2F%2Fstreetviewpixels-pa.googleapis.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DouVJ8h3F6X6C5r54t-c7xg%26yaw%3D268.64365953201184!7i16384!8i8192!4m16!1m8!3m7!1s0xd72e3db05f8386d:0x69c45326137fdc3a!2sFLIPAR+Beach+Food+House!8m2!3d36.5307331!4d-4.6248995!10e5!16s%2Fg%2F11m5znx4k3!3m6!1s0xd72e3db05f8386d:0x69c45326137fdc3a!8m2!3d36.5307331!4d-4.6248995!10e5!16s%2Fg%2F11m5znx4k3!18m1!1e1?entry=ttu&g_ep=EgoyMDI2MDYxMC4wIKXMDSoASAFQAw%3D%3D)
@@ -56,8 +55,7 @@ Gestor de contenido para redes sociales conectado a un modelo de generación de 
 
 **Sector:** Hostelería / Heladería artesanal
 **Localidad:** Fuengirola
-**Contacto:** +34 722 75 82 06
-**Perfil:** Chico italiano
+**Contacto:** [guardar fuera del repo]
 **Estado:** Reunión confirmada — Martes 23 a las 11:00
 
 **Ubicación:** [Ver en Google Maps](https://www.google.com/maps/place/Helader%C3%ADa+900+Italiana/@36.5311123,-4.6254689,231m/data=!3m2!1e3!4b1!4m6!3m5!1s0xd72e20d09f2818f:0xa9322c36aa24e5db!8m2!3d36.5311123!4d-4.6248252!16s%2Fg%2F12qfw4fkk!18m1!1e1?entry=ttu&g_ep=EgoyMDI2MDYxMC4wIKXMDSoASAFQAw%3D%3D)
@@ -84,7 +82,7 @@ Sistema interno: explorar en la reunión si gestionan pedidos a granel, proveedo
 
 **Sector:** Hostelería / Heladería artesanal
 **Localidad:** Fuengirola
-**Contacto:** Jumaju116@gmail.com
+**Contacto:** [guardar fuera del repo]
 **Estado:** Primer contacto pendiente por email
 
 **Ubicación:** [Ver en Google Maps](https://www.google.com/maps/place/La+Original+-+Helader%C3%ADa+artesanal/@36.537393,-4.6251145,16.75z/data=!4m6!3m5!1s0xd72e399113f09bb:0x2654d0f36be6ad41!8m2!3d36.53738!4d-4.622!16s%2Fg%2F11jnpw58qv!18m1!1e1?entry=ttu&g_ep=EgoyMDI2MDYxMC4wIKXMDSoASAFQAw%3D%3D)
@@ -133,7 +131,7 @@ Carta digital QR + carta digital en Google Maps (integración de menú en el per
 
 **Sector:** Hostelería / Lounge bar
 **Localidad:** Fuengirola
-**Contacto:** +34 632 91 50 75
+**Contacto:** [guardar fuera del repo]
 **Estado:** Primer contacto pendiente por teléfono/WhatsApp
 
 **Ubicación:** [Ver en Google Maps](https://www.google.com/maps/place/TAO+Lounge/@36.5403737,-4.6196089,58m/data=!3m2!1e3!5s0xd72e26a137cd6e7:0x7b8ad6f2f8e89cb3!4m10!1m2!2m1!1sTAO!3m6!1s0xd72e3286f3bdc2b:0x14454f1878cc531!8m2!3d36.5405738!4d-4.6200778!15sCgNUQU9aBSIDdGFvkgEGbG91bmdlmgEjQ2haRFNVaE5NRzluUzBWSlEwRm5TVU14Y1hSZmRFcEJFQUXgAQD6AQQIYBAu!16s%2Fg%2F11t__wtdkr!18m1!1e1?entry=ttu&g_ep=EgoyMDI2MDYxMC4wIKXMDSoASAFQAw%3D%3D)
@@ -156,8 +154,8 @@ Automatización de gestión de reservas privadas: formulario online → confirma
 
 **Sector:** Hostelería / Bar
 **Localidad:** Fuengirola
-**Contacto:** 643 60 31 01
-**Perfil:** El contacto es un chico joven, no es el decisor. Pasará la referencia a sus jefes.
+**Contacto:** [guardar fuera del repo]
+**Perfil:** Contacto indirecto — no es el decisor, pasará la referencia a los propietarios
 **Estado:** Esperando que el contacto llegue a los propietarios
 
 **Ubicación:** [Ver en Google Maps](https://www.google.com/maps/place/Los+Brothers+Fuengirola/@36.540993,-4.6961617,14784m/data=!3m1!1e3!4m10!1m2!2m1!1slos+brothers!3m6!1s0xd72e26a1a8ffffd:0x44109f59f229ce5f!8m2!3d36.5409912!4d-4.6199477!15sCgxsb3MgYnJvdGhlcnNaDiIMbG9zIGJyb3RoZXJzkgEDYmFy4AEA!16s%2Fg%2F11dxj0hvg6!18m1!1e1?entry=ttu&g_ep=EgoyMDI2MDYxMC4wIKXMDSoASAFQAw%3D%3D)
