@@ -7,63 +7,114 @@
 
 ## 1. Qué es y cómo funciona
 
-El addon `blender-mcp` instala un servidor MCP dentro de Blender que expone su API de Python (`bpy`) a Claude Code. Esto permite a Claude escribir y ejecutar scripts de Blender directamente sobre la escena abierta, sin necesidad de que el usuario sepa Python ni conozca la API de Blender.
+El addon `blender-mcp` instala un servidor socket dentro de Blender que expone su API de Python (`bpy`) a Claude Code. Esto permite a Claude escribir y ejecutar scripts de Blender directamente sobre la escena abierta, sin necesidad de que el usuario sepa Python ni conozca la API de Blender.
 
 **Flujo de trabajo:**
 1. Blender está abierto con la escena
-2. El addon MCP está activo y escuchando
-3. Claude Code está conectado al servidor MCP
-4. El usuario describe en lenguaje natural lo que quiere ("ponle un esqueleto al personaje y anima el brazo derecho")
+2. El addon MCP está activo y escuchando en `localhost:9876`
+3. Claude Code está conectado al servidor MCP (bridge via `uvx blender-mcp`)
+4. El usuario describe en lenguaje natural lo que quiere ("crea una copa de cristal con material de vidrio")
 5. Claude genera y ejecuta el script `bpy` correspondiente en tiempo real dentro de Blender
 6. El resultado es visible inmediatamente en el viewport de Blender
 
+**Arquitectura:**
+```
+Claude Code (cliente MCP)
+    ↓
+uvx blender-mcp  ← bridge MCP-to-socket
+    ↓
+localhost:9876   ← socket abierto por el addon dentro de Blender
+    ↓
+bpy (Python API de Blender)
+    ↓
+Escena de Blender
+```
+
 ---
 
-## 2. Instalación
+## 2. Instalación — estado actual (verificado 2026-06-16)
 
-### Paso 1 — Instalar el addon en Blender
-1. Descargar el addon desde https://github.com/ahujasid/blender-mcp
-2. En Blender: `Edit → Preferences → Add-ons → Install`
-3. Seleccionar el archivo `.zip` descargado
-4. Activar el addon. Aparecerá un panel en la N-panel (tecla `N`) con el botón para iniciar el servidor MCP
+### Entorno
+- Blender 4.4.3 instalado en `C:\Program Files\Blender Foundation\Blender 4.4\`
+- `uv` / `uvx` instalados en `C:\Users\victo\.local\bin` (instalado via https://astral.sh/uv)
+- Proyecto MCP configurado en `.claude/settings.json` del repositorio nebulix
 
-### Paso 2 — Añadir el servidor a Claude Code
-Añadir en `.claude/settings.json` o en la configuración global de Claude Code:
+### Paso 1 — Addon en Blender (YA COMPLETADO)
+
+El archivo `addon.py` del repo `ahujasid/blender-mcp` fue descargado y colocado en:
+```
+C:\Users\victo\AppData\Roaming\Blender Foundation\Blender\4.4\scripts\addons\blender_mcp.py
+```
+
+**Para activarlo en Blender** (hacer una sola vez):
+1. Abrir Blender
+2. `Edit → Preferences → Add-ons`
+3. Buscar "Blender MCP" en el buscador
+4. Activar la casilla — el panel aparecerá en `View3D > N-panel > BlenderMCP`
+
+Si no aparece en el buscador, instalarlo manualmente:
+- `Edit → Preferences → Add-ons → Install...`
+- Navegar a `C:\Users\victo\AppData\Roaming\Blender Foundation\Blender\4.4\scripts\addons\blender_mcp.py`
+- Seleccionar el archivo y activar
+
+### Paso 2 — Servidor MCP en Claude Code (YA COMPLETADO)
+
+Configurado a nivel **user** (afecta a todos los proyectos) con:
+
+```bash
+claude mcp add --scope user blender "C:\Users\victo\.local\bin\uvx.exe" -- --system-certs blender-mcp
+```
+
+El flag `--system-certs` es necesario porque la red local intercepta HTTPS con un certificado propio (antivirus/proxy). Sin él, `uvx` no puede descargar `blender-mcp` de PyPI y falla con `UnknownIssuer`.
+
+El `.claude/settings.json` del proyecto también lo refleja como respaldo:
 
 ```json
 {
   "mcpServers": {
     "blender": {
-      "command": "npx",
-      "args": ["-y", "blender-mcp"]
+      "command": "C:\\Users\\victo\\.local\\bin\\uvx.exe",
+      "args": ["--system-certs", "blender-mcp"]
     }
   }
 }
 ```
 
-O si el addon usa socket local (configuración alternativa):
-```json
-{
-  "mcpServers": {
-    "blender": {
-      "command": "python",
-      "args": ["-m", "blender_mcp.client"],
-      "env": {
-        "BLENDER_PORT": "8400"
-      }
-    }
-  }
-}
+### Paso 3 — Conectar (hacer cada sesión)
+
+1. Abrir Blender con la escena que se quiere trabajar
+2. Pulsar `N` para abrir el panel lateral
+3. Ir a la pestaña **BlenderMCP**
+4. Pulsar **"Connect to Claude"** (o "Start Server")
+5. El addon empieza a escuchar en `localhost:9876`
+6. Abrir (o reiniciar) Claude Code en el repositorio nebulix — el servidor `blender` estará disponible
+
+**Verificación de conexión (test mínimo):**
+
+```python
+# Este código ejecutado desde Claude crea una esfera roja — confirma que todo funciona
+import bpy
+bpy.ops.mesh.primitive_uv_sphere_add(radius=1, location=(0, 0, 0))
+sphere = bpy.context.active_object
+mat = bpy.data.materials.new(name="Rojo")
+mat.use_nodes = True
+mat.node_tree.nodes["Principled BSDF"].inputs["Base Color"].default_value = (1.0, 0.0, 0.0, 1.0)
+sphere.data.materials.append(mat)
 ```
 
-### Paso 3 — Conectar
-1. En Blender, abrir el panel N → pestaña MCP → pulsar "Start Server"
-2. En Claude Code, el servidor `blender` aparecerá disponible
-3. Ya se puede operar Blender desde Claude
+Conexión confirmada el **2026-06-16** con Blender 4.4.3 en Windows 11.
 
 ---
 
 ## 3. Qué puede hacer Claude en Blender
+
+### Materiales y shaders
+
+Claude puede crear materiales complejos usando el sistema de nodos de Blender:
+- Materiales PBR (Principled BSDF): roughness, metallic, specular
+- Vidrio y transparencias: IOR, transmission, alpha
+- Emisivos, SSS (subsurface scattering para piel/cera)
+- Animación de parámetros de material (color que cambia en el tiempo)
 
 ### Rigging (esqueletos y huesos)
 
@@ -72,30 +123,20 @@ O si el addon usa socket local (configuración alternativa):
 ```
 1. Importar modelo (.obj, .glb, .fbx)
 2. Crear Armature (esqueleto)
-3. Añadir y posicionar huesos:
-   - Root (base, cadera)
-   - Spine (columna)
-   - Shoulder.L / Shoulder.R
-   - UpperArm.L / UpperArm.R
-   - ForeArm.L / ForeArm.R
-   - Hand.L / Hand.R
-   - Head / Neck
-   - Thigh.L / Thigh.R
-   - Shin.L / Shin.R
-   - Foot.L / Foot.R
+3. Añadir y posicionar huesos (Root → Spine → extremidades)
 4. Asignar pesos automáticos (Armature Deform with Automatic Weights)
 5. Verificar deformaciones rotando huesos
 6. Exportar como .glb con animación
 ```
 
-La clave es `bpy.ops.object.parent_set(type='ARMATURE_AUTO')` — el algoritmo de pesos automáticos de Blender asigna vértices a huesos por proximidad geométrica. En modelos con extremidades bien definidas (como los de Meshy) funciona razonablemente bien sin ajuste manual.
+La clave es `bpy.ops.object.parent_set(type='ARMATURE_AUTO')` — asigna vértices a huesos por proximidad geométrica.
 
 ### Animaciones por keyframes
 
 Claude puede crear animaciones describiendo los movimientos:
-- "El brazo derecho sube 45 grados en el frame 1 y vuelve al inicio en el frame 30"
-- "La cabeza gira levemente de izquierda a derecha en un ciclo de 60 frames"
-- "El personaje hace un salto entre el frame 1 y el 50"
+- "El líquido sube y flota en espiral durante 120 frames"
+- "La cámara hace un orbit lento alrededor del objeto"
+- "El tapón se levanta solo entre los frames 24 y 48"
 
 ```python
 # Ejemplo de lo que Claude generaría
@@ -118,71 +159,69 @@ bone.keyframe_insert("rotation_euler")
 | Modificar geometría | Subdivisión, suavizado, extrudir caras |
 | Configurar iluminación | HDRI, luces de área, sol |
 | Configurar cámara | Posición, focal, profundidad de campo |
-| Renderizar | Configurar Cycles o EEVEE y ejecutar render |
+| Renderizar | Configurar Cycles o EEVEE y lanzar render |
 | Crear geometría desde cero | Primitivas, curvas, superficies |
+| Simulaciones | Mantaflow (fluidos), partículas, cloth |
 | Batch operations | Aplicar el mismo proceso a múltiples objetos |
 
 ---
 
 ## 4. Limitaciones reales
 
-### Pesos automáticos no siempre son suficientes
-En modelos complejos o con geometría sucia (vértices solapados, normales invertidas), los pesos automáticos producen deformaciones extrañas. El ajuste fino de weight painting es difícil de automatizar — requiere revisión visual humana.
-
-**Señal de problema:** al rotar un hueso del brazo, también se deforma el torso o la pierna. Indica que los pesos automáticos asignaron vértices incorrectamente.
-
-**Solución:** Claude puede hacer un segundo paso con `vertex_group_clean` o ajustar manualmente los grupos de vértices, pero para personajes complejos es más rápido que un humano lo revise en Weight Paint Mode.
-
 ### Claude no ve el viewport
-MCP da acceso a la API de Blender, no a una imagen del viewport. Claude no puede "ver" cómo quedó el resultado visualmente. Puede leer datos (posiciones de vértices, nombres de objetos, valores de pesos) pero no evaluar estéticamente si la deformación es natural.
+MCP da acceso a la API de Blender, no a una captura del viewport. Claude puede leer datos (posiciones de vértices, valores de nodos, nombres de objetos) pero no evaluar estéticamente el resultado visual.
 
-**Workaround:** el usuario revisa en Blender y describe a Claude qué corregir ("el hombro se deforma raro cuando subo el brazo"), y Claude ajusta los parámetros en consecuencia.
+**Workaround:** el usuario revisa en Blender y describe a Claude qué corregir ("el reflejo del vidrio parece demasiado opaco"), y Claude ajusta los parámetros en consecuencia.
 
-### Animaciones complejas requieren guía
-Para animaciones con física (pelo, ropa), IK (cinemática inversa para pies y manos), o expresiones faciales, Claude puede configurar los sistemas pero el ajuste de parámetros suele necesitar iteración con el usuario.
+### Simulaciones de fluidos son lentas para preview
+Mantaflow (simulación real de fluidos) puede tardar minutos en bake incluso en preview. Para contenido de RRSS donde se necesita iterar rápido, la alternativa es geometría esculpida con shader animado que imite el movimiento del fluido.
+
+### Pesos automáticos no siempre son suficientes
+En modelos complejos o con geometría sucia, los pesos automáticos producen deformaciones extrañas. Requieren revisión visual humana en Weight Paint Mode.
+
+### Animaciones complejas con física requieren guía
+Para IK, pelo, ropa o expresiones faciales, Claude puede configurar los sistemas pero el ajuste fino necesita iteración.
 
 ---
 
-## 5. Flujo recomendado: de imagen a modelo animado en web
+## 5. Flujo de trabajo — efectos visuales para RRSS
+
+Para contenido visual de alto impacto para redes sociales (caso Flipar Beach Food House):
+
+```
+1. Diseñar el efecto en Blender via Claude Code (MCP activo)
+        ↓
+2. Preview en Cycles (256 samples mínimo para evaluar materiales)
+        ↓
+3. Revisar visualmente en Blender, pedir ajustes a Claude
+        ↓
+4. Render final: 1080x1080 (feed) o 1080x1920 (Stories)
+        ↓
+5. Exportar PNG con canal alpha
+        ↓
+6. Componer overlay de texto con el sistema de RRSS
+```
+
+Ver efectos específicos para Flipar en: `clientes/flipar-beach-food-house/04-tecnico/blender-efectos.md`
+
+---
+
+## 6. Flujo de trabajo — de imagen a modelo animado en web
 
 ```
 1. Imagen de referencia del personaje
         ↓
-2. Meshy (Image to 3D)
-   → Descargar .obj + texturas PBR
+2. Meshy (Image to 3D) → .obj + texturas PBR
         ↓
 3. Blender + Claude Code (vía MCP)
    → Importar .obj
    → Claude crea el esqueleto y hace rigging automático
-   → Claude crea animaciones por keyframes (ej: saludo, respiración)
+   → Claude crea animaciones por keyframes
    → Exportar como .glb con animación embebida
         ↓
 4. Proyecto web React + Three.js
    → GLTFLoader carga el .glb
    → AnimationMixer reproduce la animación
-   → El personaje se mueve en la web
-```
-
----
-
-## 6. Ejemplo de conversación con Claude en Blender MCP
-
-```
-Usuario: Tengo el personaje importado en Blender. 
-         Ponle un esqueleto para un personaje humanoide 
-         y haz que el brazo derecho salude.
-
-Claude: [ejecuta en Blender]
-  1. Crea Armature con jerarquía Root → Spine → Shoulder.R → UpperArm.R → ForeArm.R → Hand.R
-  2. Posiciona los huesos alineados con la geometría
-  3. Aplica pesos automáticos
-  4. Crea animación de saludo: frames 0-60, brazo sube y baja 3 veces
-  5. Exporta como personaje_saludo.glb
-
-Usuario: El hombro se deforma un poco en el torso al subir el brazo.
-         Ajusta los pesos del hombro para que no afecte al torso.
-
-Claude: [ajusta vertex groups de Shoulder.R y UpperArm.R, reduce influencia en vértices del torso]
 ```
 
 ---
@@ -194,12 +233,27 @@ Claude: [ajusta vertex groups de Shoulder.R y UpperArm.R, reduce influencia en v
 - Automatizar la preparación de assets 3D sin aprender Blender en profundidad
 
 ### Para clientes
+- Contenido visual para RRSS: animaciones de producto con efectos imposibles (líquidos flotando, refracciones, etc.)
 - Clientes con mascota de marca: generar el modelo con Meshy, riggear con Blender MCP, animar y embeber en su web con Three.js
 - Producto 3D interactivo: el usuario puede rotar y explorar el producto en la web
-- Visualizadores arquitectónicos simples
 
 ### Diferenciador comercial
-Combinar Meshy + Blender MCP + Three.js permite ofrecer webs con elementos 3D animados de alta calidad en un tiempo que antes requería un equipo de artistas 3D. Es un valor diferencial claro frente a otras agencias web.
+Combinar Blender MCP + Three.js permite ofrecer webs y contenido con elementos 3D de alta calidad en un tiempo que antes requería un equipo de artistas 3D.
+
+---
+
+## 8. Troubleshooting
+
+| Error | Causa probable | Solución |
+|---|---|---|
+| Claude no ve el servidor `blender` | Addon no activo o servidor no iniciado | Verificar que el addon está activado y que se pulsó "Connect to Claude" en el N-panel |
+| `Connection refused` en puerto 9876 | Blender cerrado o addon sin iniciar | Abrir Blender, activar addon, pulsar Start Server |
+| `uvx not found` | `uv` no está en el PATH | Usar ruta absoluta `C:\Users\victo\.local\bin\uvx.exe` en el config |
+| `Failed to fetch: UnknownIssuer` al arrancar | Proxy/antivirus intercepta HTTPS con certificado propio | Añadir `--system-certs` a los args de uvx en la config MCP |
+| `Add-on not loaded: No module named 'blender_mcp'` | Error interno al cargar el addon en GUI mode | Reiniciar Blender — el addon se carga bien en el segundo arranque |
+| `WinError 3: extensions\user_default not found` | Carpetas de extensiones de Blender 4.4 no creadas | Crear `%APPDATA%\Blender Foundation\Blender\4.4\extensions\user_default` y `\blender_org` |
+| El servidor MCP no carga al abrir Claude Code | Dos entradas duplicadas en `.claude.json` con distinta capitalización | Usar `claude mcp add --scope user` para registrarlo a nivel usuario |
+| Render muy lento | Samples demasiado altos o GPU no usada | Usar GPU en Preferences → System → Cycles Render Devices |
 
 ---
 
@@ -209,3 +263,4 @@ Combinar Meshy + Blender MCP + Three.js permite ofrecer webs con elementos 3D an
 - Addon blender-mcp: https://github.com/ahujasid/blender-mcp
 - API Python de Blender (bpy): https://docs.blender.org/api/current
 - Documentación MCP de Anthropic: https://modelcontextprotocol.io
+- uv (gestor de paquetes Python): https://astral.sh/uv

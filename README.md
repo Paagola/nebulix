@@ -36,7 +36,8 @@ nebulix/
 │   ├── framer-motion.md               — Librería de animaciones React (instalación y reglas de uso)
 │   ├── skill-ui-ux-pro-max.md         — Skill de Claude Code con inteligencia de diseño UI/UX
 │   ├── componentes-21st-dev.md        — Catálogo de componentes React de la comunidad (21st.dev)
-│   └── shopify-mcp.md                 — Integración Shopify + MCP: instalación, scopes, casos de uso y seguridad
+│   ├── shopify-mcp.md                 — Integración Shopify + MCP: instalación, scopes, casos de uso y seguridad
+│   └── blender-mcp.md                 — Blender + Claude Code vía MCP: instalación, efectos 3D, render para RRSS
 │
 ├── estandares/
 │   ├── README.md                      — Principios generales y qué archivo aplica a qué
