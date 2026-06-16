@@ -204,6 +204,8 @@ Para contenido visual de alto impacto para redes sociales (caso Flipar Beach Foo
 
 Ver efectos específicos para Flipar en: `clientes/flipar-beach-food-house/04-tecnico/blender-efectos.md`
 
+**Efecto completo documentado paso a paso** (texto 3D → fractura Voronoi por letra → export GLB → hover de explosión/recomposición en Three.js): [blender/fractura-voronoi-letras-web.md](blender/fractura-voronoi-letras-web.md)
+
 ---
 
 ## 6. Flujo de trabajo — de imagen a modelo animado en web
