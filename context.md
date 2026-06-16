@@ -82,6 +82,9 @@ Ante la duda sobre dónde colocar algo, elige la carpeta cuyo nombre más se ace
 - Diseño UI/UX asistido por IA (skill de Claude Code) → `herramientas/skill-ui-ux-pro-max.md`
 - Componentes React de terceros → `herramientas/componentes-21st-dev.md`
 - Integración Shopify con Claude Code → `herramientas/shopify-mcp.md`
+- Plataforma Higgsfield (modelos, planes) → `herramientas/higgsfield-spec.md`
+- Generación de imagen/vídeo IA hiperrealista (dirección de arte, prompts) → `herramientas/directoria-cloud.md` y el paquete completo en `herramientas/directoria-cloud/`
+- Flujo práctico de producción (Pinterest → decodificación → generación → producto real → animación) → `herramientas/directoria-cloud-flujo-practico.md`
 
 ### Si la pregunta es sobre cómo estructurar carpetas o archivos de código
 → Leer primero: `estandares/README.md`
@@ -130,7 +133,11 @@ nebulix/
 │   ├── framer-motion.md               — Animaciones React: instalación, rebrand a Motion, reglas de uso
 │   ├── skill-ui-ux-pro-max.md         — Skill de Claude Code para diseño UI/UX (instalado a nivel usuario)
 │   ├── componentes-21st-dev.md        — Componentes React de 21st.dev: instalación por CLI y checklist
-│   └── shopify-mcp.md                 — Integración Shopify + MCP: instalación, scopes, casos de uso y seguridad
+│   ├── shopify-mcp.md                 — Integración Shopify + MCP: instalación, scopes, casos de uso y seguridad
+│   ├── higgsfield-spec.md             — Plataforma Higgsfield: modelos de imagen/vídeo, planes y precios
+│   ├── directoria-cloud.md            — DirectorIA Cloud: paquete de prompts para dirección de arte IA hiperrealista
+│   ├── directoria-cloud-flujo-practico.md — Flujo práctico de producción de vídeo cinematográfico con IA (curso)
+│   └── directoria-cloud/              — Paquete completo: SYSTEM_PROMPT, ONBOARDING, knowledge/, templates/, examples/
 │
 ├── estandares/
 │   ├── README.md                      — Principios generales y qué archivo aplica a qué

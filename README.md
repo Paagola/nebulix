@@ -37,7 +37,10 @@ nebulix/
 │   ├── skill-ui-ux-pro-max.md         — Skill de Claude Code con inteligencia de diseño UI/UX
 │   ├── componentes-21st-dev.md        — Catálogo de componentes React de la comunidad (21st.dev)
 │   ├── shopify-mcp.md                 — Integración Shopify + MCP: instalación, scopes, casos de uso y seguridad
-│   └── blender-mcp.md                 — Blender + Claude Code vía MCP: instalación, efectos 3D, render para RRSS
+│   ├── blender-mcp.md                 — Blender + Claude Code vía MCP: instalación, efectos 3D, render para RRSS
+│   ├── higgsfield-spec.md             — Plataforma Higgsfield: modelos de imagen/vídeo, planes y precios
+│   ├── directoria-cloud.md            — DirectorIA Cloud: paquete de prompts para dirección de arte IA hiperrealista (ver directoria-cloud/)
+│   └── directoria-cloud-flujo-practico.md — Flujo práctico de creación de vídeo cinematográfico con IA (curso): Pinterest → decodificación → generación → producto real → animación
 │
 ├── estandares/
 │   ├── README.md                      — Principios generales y qué archivo aplica a qué
