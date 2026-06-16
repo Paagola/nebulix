@@ -43,6 +43,7 @@ Ante la duda sobre dónde colocar algo, elige la carpeta cuyo nombre más se ace
 - Webs → `servicios/desarrollo-web.md`
 - Apps móviles → `servicios/aplicaciones-moviles.md`
 - Gestión / e-commerce / paneles → `servicios/procesos-internos.md`
+- Contenido visual con IA (imagen/vídeo para anuncios) → `servicios/contenido-visual-ia.md`
 
 ### Si la pregunta es sobre precios, cobro o condiciones económicas
 → Leer primero: `negocio/precios.md`
@@ -122,7 +123,8 @@ nebulix/
 ├── servicios/
 │   ├── desarrollo-web.md              — Webs, automatizaciones, parallax, chatbots
 │   ├── aplicaciones-moviles.md        — Apps Flutter Android + iOS
-│   └── procesos-internos.md          — E-commerce, paneles de admin, gestión de stock
+│   ├── procesos-internos.md          — E-commerce, paneles de admin, gestión de stock
+│   └── contenido-visual-ia.md         — Imagen y vídeo IA para anuncios: alcance, tarifas y estimación de ingresos
 │
 ├── negocio/
 │   ├── precios.md                     — Tiers, tarifas, estructura de pagos

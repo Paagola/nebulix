@@ -24,7 +24,8 @@ nebulix/
 ├── servicios/
 │   ├── desarrollo-web.md              — Webs profesionales con automatizaciones
 │   ├── aplicaciones-moviles.md        — Apps Flutter iOS/Android
-│   └── procesos-internos.md          — E-commerce, gestión de stock, paneles de admin
+│   ├── procesos-internos.md          — E-commerce, gestión de stock, paneles de admin
+│   └── contenido-visual-ia.md         — Imagen y vídeo IA para anuncios: alcance, tarifas y estimación de ingresos
 │
 ├── negocio/
 │   ├── precios.md                     — Modelo de precios y estructura de cobro
