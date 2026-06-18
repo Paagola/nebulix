@@ -34,12 +34,18 @@ proyecto/
 ├── src/
 │   ├── main.tsx                # Monta la app React en #root
 │   ├── App.tsx                 # Router raíz + layout global
-│   ├── index.css               # @import "tailwindcss"
+│   ├── index.css               # Solo imports — ver src/styles/
 │   ├── vite-env.d.ts
 │   ├── assets/
-│   │   ├── images/             # PNG, WebP, SVG estáticos
+│   │   ├── img/                # PNG, WebP, SVG estáticos
 │   │   ├── gifs/               # Demos animadas de proyectos
 │   │   └── video/              # Vídeos de fondo o hero
+│   ├── styles/                 # CSS dividido por sección (máx. 300 líneas por archivo)
+│   │   ├── variables.css       # @import "tailwindcss" + tokens :root + reset base
+│   │   ├── nav.css
+│   │   ├── hero.css
+│   │   ├── [seccion].css       # Un archivo por sección o página
+│   │   └── responsive.css      # Todos los @media queries juntos al final
 │   ├── components/             # Componentes de sección y reutilizables
 │   │   └── ui/                 # Componentes UI base (ScrollProgress, etc.)
 │   ├── pages/                  # Páginas completas (AvisoLegal, Privacidad, etc.)
@@ -116,7 +122,10 @@ Estas reglas aplican a todos los proyectos Nebulix con este stack:
 - **Animaciones:** `import { motion, AnimatePresence } from "motion/react"` — **nunca** `framer-motion`
 - **Tailwind v4:** no generar clases arbitrarias con template literals (ej. `` `text-${color}-500` `` está prohibido)
 - **Tailwind v4:** usar Motion para animaciones de altura — no `max-h-*` con transición CSS
-- **Imports de assets:** usar rutas relativas desde `src/assets/` o el alias `@/src/assets/`
+- **CSS — máx. 300 líneas por archivo:** `src/index.css` es solo el punto de entrada de `@import`s. Los estilos van en `src/styles/[seccion].css`. Un archivo por sección o página. `src/styles/responsive.css` agrupa todos los `@media` al final. Esto facilita encontrar y editar estilos sin navegar 1000+ líneas.
+- **CSS — fuentes externas (`@import url(...)`) SIEMPRE en `src/index.css` como primera línea**, antes de `@import "./styles/variables.css"`. PostCSS fusiona todos los archivos en orden; si el `@import url()` queda después del output de Tailwind (~1984 líneas), el build falla con `@import must precede all other statements`.
+- **Assets dentro de `src/`:** las imágenes y recursos estáticos van en `src/assets/img/` (no en una carpeta `assets/` raíz). Así Vite los trata como módulos, permite hash de cache en build y los imports TS/TSX funcionan con rutas relativas correctas.
+- **Imports de assets:** usar rutas relativas desde el archivo que importa (ej. `../assets/img/banner.webp` desde `src/components/`)
 - **Variables de entorno:** acceder solo desde funciones serverless (`api/`) — nunca exponerlas al bundle del cliente
 - **TypeScript:** `tsc --noEmit` debe pasar sin errores antes de hacer commit
 
